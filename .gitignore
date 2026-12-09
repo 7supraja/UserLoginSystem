@@ -1,0 +1,23 @@
+# .NET build output
+bin/
+obj/
+
+# Visual Studio and VS Code user files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# JetBrains Rider
+.idea/
+
+# Local environment and secrets
+.env
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

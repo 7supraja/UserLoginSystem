@@ -1,0 +1,43 @@
+@model UserLoginSystem.Data.ApplicationUser
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container py-4">
+    <div class="card shadow-sm">
+        <div class="card-body p-4">
+            <h1 class="mb-3">Dashboard</h1>
+
+            <div class="alert alert-success">
+                You have logged in successfully.
+            </div>
+
+            <h2 class="h4">
+                Welcome, @Model.FullName!
+            </h2>
+
+            <p class="text-muted">
+                Only authenticated users can access this page.
+            </p>
+
+            <hr />
+
+            <dl class="row">
+                <dt class="col-sm-3">Full name</dt>
+                <dd class="col-sm-9">@Model.FullName</dd>
+
+                <dt class="col-sm-3">Email</dt>
+                <dd class="col-sm-9">@Model.Email</dd>
+            </dl>
+
+            <form asp-controller="Account"
+                  asp-action="Logout"
+                  method="post">
+                <button type="submit" class="btn btn-danger">
+                    Logout
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
